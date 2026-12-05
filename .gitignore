@@ -46,3 +46,23 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+lectures/*
+
+# Backend dataset downloads (CIFAR-10 cache, ~340MB)
+backend/data/
+
+# Python test/build artifacts
+.coverage
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Training outputs and local secrets
+backend/checkpoints/
+backend/.env
+
+# Local env files and session working docs
+/.env
+.env.local
+.env.*.local
